@@ -1,9 +1,17 @@
 # Feature Specification: [FEATURE NAME]
 
-**Feature Branch**: `[###-feature-name]`  
-**Created**: [DATE]  
-**Status**: Draft  
+**Feature Branch**: `[###-feature-name]`
+**Created**: [DATE]
+**Status**: Draft
 **Input**: User description: "$ARGUMENTS"
+
+**Constitution Compliance**: This specification adheres to the Todo Full-Stack Web Application Constitution principles:
+- Spec-Driven Development (SDD): Following Write Spec → Generate Plan → Break into Tasks → Implement
+- Agentic Dev Stack Compliance: Following the defined workflow
+- No Manual Coding Outside Generated Output: All code must be produced through defined workflow
+- Follow QWEN.md Files: Using QWEN.md as primary guidance
+- Monorepo Structure Preservation: Maintaining existing repository structure
+- Specification Updates: Keeping specs updated when behavior changes
 
 ## User Scenarios & Testing *(mandatory)*
 

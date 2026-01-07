@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+Gates determined based on constitution file:
+- Spec-Driven Development compliance: All development follows Write Spec → Generate Plan → Break into Tasks → Implement
+- Agentic Dev Stack compliance: Following the defined workflow
+- No manual coding outside generated output: All code must be produced through defined workflow
+- Following QWEN.md files: Using QWEN.md as primary guidance
+- Monorepo structure preservation: Maintaining existing repository structure
+- Specification updates: Keeping specs updated when behavior changes
 
 ## Project Structure
 
